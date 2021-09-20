@@ -1,5 +1,7 @@
 Welcome to the rfid-learning-capstone wiki!
 
+* [[Milestones]]
+
 * [[Design Ideas]]
 
 * [[RFID Learning]]
