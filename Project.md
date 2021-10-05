@@ -5,3 +5,5 @@
 - Obtain a RFID bracelet and figure out how to get payments to go through the chip. 
 
 - Create a website where funds can be transferred to and from the client and the RFID chip. 
+
+- Check out this link [here](https://www.deviceplus.com/raspberry-pi/integrate-rfid-module-raspberry-pi/)
