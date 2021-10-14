@@ -1,0 +1,1 @@
+for the first milestone I ran into the issue where I try to run a script where it implements the RFC522 module. But when I go to run the python file, an error comes up exclaiming how the module can not be found. 
