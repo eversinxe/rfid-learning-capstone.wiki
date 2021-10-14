@@ -2,6 +2,7 @@
 
     - [[Deliverable 1]]
         - [[Photos of Pi]]
+        - [[Issues]]
 
 
 - [[Milestone 2]]
