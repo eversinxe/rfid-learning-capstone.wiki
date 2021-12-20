@@ -7,4 +7,4 @@
 
 - [[Milestone 2]]
 
-    - [[Design Project 2]]
+    - [[Overview]]
