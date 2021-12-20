@@ -1,0 +1,1 @@
+After this milestone - I finished up the script but there are some tweaks that need to be made as itt does not present the UID of the RFID. This is a major issue right now as the script keeps giving me an error about the Mrfc522 module. 
